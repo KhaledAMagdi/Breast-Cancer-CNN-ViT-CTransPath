@@ -1,0 +1,18 @@
+# dataset (download it yourself, see README)
+BreaKHis_v1/
+*.tar.gz
+
+# everything the notebook writes, except the fixed patient folds
+working/*
+!working/dataset_folds.csv
+
+# model weights
+*.pth
+
+# environments / editors
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
