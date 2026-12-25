@@ -58,3 +58,8 @@ All tested patients pooled, value [95% CI] from a patient-level bootstrap (2,000
    - Choose which models to train in section 2 (`RUN_CNN`, `RUN_VIT`, `RUN_CTRANSPATH`).
    - Pretrained weights are downloaded automatically on first use.
    - Outputs (models, CSVs, figures) are written to `working/`.
+     
+## References
+
+- F. A. Spanhol, L. S. Oliveira, C. Petitjean, L. Heutte. *A Dataset for Breast Cancer Histopathological Image Classification.* IEEE Transactions on Biomedical Engineering, 2016.
+- X. Wang et al. *Transformer-based unsupervised contrastive learning for histopathological image classification.* Medical Image Analysis, 2022 (CTransPath).
